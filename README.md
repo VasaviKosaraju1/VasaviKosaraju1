@@ -4,12 +4,9 @@
 
 [Explore all four projects](https://github.com/VasaviKosaraju1/vasavi-data-portfolio) — a PySpark and Delta Lake pipeline, a dbt and Airflow warehouse, a financial KPI dashboard, and a customer churn analysis.
 
+I build reproducible data projects with **Python and SQL**, from incremental ingestion and data quality checks to financial dashboards and churn analysis. My portfolio uses synthetic datasets and includes setup instructions, automated tests, and measured results.
 
-☁️ Focused on **DevOps & Cloud Engineering**, with an interest in **AI/ML**.  
-🛠️ Building portfolio tools for deployment checks, automation, and service reliability.  
-🌱 Exploring information retrieval, evaluation, and the engineering behind reliable AI applications.  
-🤝 Connect with me on [LinkedIn](https://www.linkedin.com/in/vasavik1/) or explore my pinned projects below.  
-🚀 [Try my Runbook Search demo](https://vasavikosaraju1.github.io/runbook-search/) — browser-based retrieval with source references.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/vasavik1/) or browse the projects under **Explore my work**.
 
 ## 🔧 Featured build: Runbook Search
 
