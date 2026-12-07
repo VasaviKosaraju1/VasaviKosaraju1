@@ -1,5 +1,10 @@
 # 👋 Hi, I’m Vasavi!
 
+## Data Engineering & Analytics Portfolio
+
+[Explore all four projects](https://github.com/VasaviKosaraju1/vasavi-data-portfolio) — a PySpark and Delta Lake pipeline, a dbt and Airflow warehouse, a financial KPI dashboard, and a customer churn analysis.
+
+
 ☁️ Focused on **DevOps & Cloud Engineering**, with an interest in **AI/ML**.  
 🛠️ Building portfolio tools for deployment checks, automation, and service reliability.  
 🌱 Exploring information retrieval, evaluation, and the engineering behind reliable AI applications.  
