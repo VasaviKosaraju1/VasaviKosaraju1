@@ -62,6 +62,11 @@ My current AI-related projects use **Python, BM25 retrieval, and retrieval evalu
 
 ## 🛠️ Explore my work
 
+| Data Engineering | Data Analytics |
+| --- | --- |
+| [Financial Data Pipeline](https://github.com/VasaviKosaraju1/vasavi-data-portfolio/tree/main/financial-lakehouse) — incremental PySpark and Delta Lake ingestion | [Financial KPI Dashboard](https://github.com/VasaviKosaraju1/vasavi-data-portfolio/tree/main/financial-kpi) — SQL reporting and a regional dashboard |
+| [Cloud Warehouse ETL](https://github.com/VasaviKosaraju1/vasavi-data-portfolio/tree/main/warehouse-elt) — dbt and Airflow with S3-compatible inputs | [Customer Retention & Churn](https://github.com/VasaviKosaraju1/vasavi-data-portfolio/tree/main/customer-retention) — Python and SQL analysis with holdout evaluation |
+
 | DevOps & Cloud | AI/ML exploration |
 | --- | --- |
 | [Release Preflight](https://github.com/VasaviKosaraju1/release-preflight) — Kubernetes deployment checks | [Runbook Search](https://github.com/VasaviKosaraju1/runbook-search) — BM25 retrieval with source references |
