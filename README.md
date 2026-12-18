@@ -2,6 +2,8 @@
 
 ## Data Engineering & Analytics Portfolio
 
+**Featured project:** [Integrated Financial Data Platform](https://github.com/VasaviKosaraju1/vasavi-data-portfolio/tree/main/integrated-finance) — Spark and Delta Lake, an Airflow-orchestrated dimensional warehouse, 50,000 current synthetic transactions and financial reporting.
+
 [Explore all four projects](https://github.com/VasaviKosaraju1/vasavi-data-portfolio) — a PySpark and Delta Lake pipeline, a dbt and Airflow warehouse, a financial KPI dashboard, and a customer churn analysis.
 
 I build reproducible data projects with **Python and SQL**, from incremental ingestion and data quality checks to financial dashboards and churn analysis. My portfolio uses synthetic datasets and includes setup instructions, automated tests, and measured results.
